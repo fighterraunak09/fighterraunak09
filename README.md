@@ -2,7 +2,7 @@
 
 I'm exploring how reliable language models are, using small experiments that anyone can rerun.
 
-🎓 Indian Institute of Technology, Patna · Patliputra University<br>
+🎓 Indian Institute of Technology, Patna · Lovely Professional University (LPU), Punjab<br>
 📍 Jalandhar, Punjab, India<br>
 💼 [Connect with me on LinkedIn](https://in.linkedin.com/in/shiksha-raunak-95a611301)
 
