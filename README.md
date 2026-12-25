@@ -2,6 +2,10 @@
 
 I'm exploring how reliable language models are, using small experiments that anyone can rerun.
 
+🎓 Indian Institute of Technology, Patna · Patliputra University<br>
+📍 Jalandhar, Punjab, India<br>
+💼 [Connect with me on LinkedIn](https://in.linkedin.com/in/shiksha-raunak-95a611301)
+
 ## Featured project
 
 ### [Project Aaina](https://github.com/fighterraunak09/Project_Aaina)
@@ -16,3 +20,7 @@ I'm exploring how reliable language models are, using small experiments that any
 *Preliminary: based on 50 question groups with AI-assigned labels that have not yet been checked by a person.*
 
 **Built with:** Python · pandas · NumPy · scikit-learn · ONNX Runtime · llama.cpp · Matplotlib
+
+## Certifications
+
+- **DevFest Certificate**, GDG Patna (December 2025)
